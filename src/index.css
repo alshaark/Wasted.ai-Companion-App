@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cyber-cyan: #00f2ff;
+  --color-cyber-dark: #0a0a0a;
+  --color-cyber-gray: #1a1a1a;
+  --font-display: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-black text-white font-sans antialiased;
+  }
+}
+
+.glass-card {
+  @apply bg-cyber-gray/50 border border-white/10 backdrop-blur-md rounded-2xl;
+}
+
+.neon-glow {
+  box-shadow: 0 0 15px rgba(0, 242, 255, 0.4);
+}
+
+.neon-border {
+  @apply border-cyber-cyan/30;
+}
+
+/* Hide scrollbar for carousel */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

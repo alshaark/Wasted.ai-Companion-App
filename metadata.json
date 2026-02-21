@@ -1,0 +1,7 @@
+{
+  "name": "WASTED.ai",
+  "description": "AI-powered waste segregation companion app with a cyber-green aesthetic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
